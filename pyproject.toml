@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "industrial-segmentation-suite"
+version = "0.1.0"
+description = "Semantic & instance segmentation toolkit with mask codecs, mask-quality analytics, post-processing and serving"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Sayfulloh Khurbaev", email = "sayfulloh15@gmail.com" }]
+keywords = ["segmentation", "mask-metrics", "miou", "rle", "polygons", "morphology", "computer-vision", "defect-analysis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.12",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26,<3",
+  "pillow>=10",
+  "matplotlib>=3.8",
+]
+
+[project.optional-dependencies]
+service = [
+  "fastapi>=0.110",
+  "python-multipart>=0.0.9",
+  "uvicorn>=0.29",
+]
+torch = [
+  "torch>=2.2",
+  "torchvision>=0.17",
+]
+dev = [
+  "pytest>=8",
+  "httpx>=0.27",
+  "fastapi>=0.110",
+  "python-multipart>=0.0.9",
+  "uvicorn>=0.29",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+seg-suite = "seg_suite.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+ignore = ["E501"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/seg_suite/service/app.py" = ["B008"]

@@ -1,0 +1,66 @@
+{
+  "images": 6,
+  "width": 256,
+  "height": 256,
+  "seed": 11,
+  "noise_sigma": 8.0,
+  "blur_every": 3,
+  "min_area": 25,
+  "close_radius": 2,
+  "open_radius": 0,
+  "fill_holes": true,
+  "synthetic": true,
+  "segmenter": "reference-rule",
+  "segmenter_info": {
+    "name": "reference-rule",
+    "num_classes": 5,
+    "class_names": [
+      "background",
+      "crack",
+      "corrosion",
+      "pole",
+      "hazard_zone"
+    ]
+  },
+  "headline": {
+    "raw": {
+      "miou": 0.947205,
+      "miou_fg": 0.936005,
+      "pixel_accuracy": 0.99233,
+      "mean_boundary_f1": 0.837478
+    },
+    "postprocessed": {
+      "miou": 0.952541,
+      "miou_fg": 0.941584,
+      "pixel_accuracy": 0.996796,
+      "mean_boundary_f1": 0.95629
+    }
+  },
+  "per_class_iou": {
+    "raw": {
+      "background": 0.992002,
+      "crack": 0.862009,
+      "corrosion": 0.959111,
+      "pole": 0.928831,
+      "hazard_zone": 0.994071
+    },
+    "postprocessed": {
+      "background": 0.996371,
+      "crack": 0.816536,
+      "corrosion": 0.971522,
+      "pole": 0.984205,
+      "hazard_zone": 0.994071
+    }
+  },
+  "artifacts": [
+    "metrics.json",
+    "metrics_raw.json",
+    "metrics_post.json",
+    "summary.json",
+    "report.md",
+    "overlays_grid.jpg",
+    "charts/confusion_matrix.png",
+    "charts/per_class_iou.png",
+    "charts/boundary_f1.png"
+  ]
+}

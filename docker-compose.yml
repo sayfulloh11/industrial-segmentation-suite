@@ -1,0 +1,39 @@
+services:
+  demo:
+    build: .
+    image: industrial-segmentation-suite:local
+    command: ["python", "-m", "seg_suite", "demo", "--out", "/data/demo"]
+    volumes:
+      - ./docker_runs:/data
+
+  test:
+    build: .
+    image: industrial-segmentation-suite:local
+    command: ["python", "-m", "pytest", "-q"]
+    volumes:
+      - ./docker_runs:/data
+
+  infer:
+    build: .
+    image: industrial-segmentation-suite:local
+    command: ["python", "-m", "seg_suite", "infer", "--source", "data/samples", "--out", "/data/infer", "--manifest", "data/samples_manifest.json"]
+    volumes:
+      - ./docker_runs:/data
+
+  api:
+    build: .
+    image: industrial-segmentation-suite:local
+    ports:
+      - "8000:8000"
+    environment:
+      SEG_SUITE_BACKEND: reference
+      SEG_SUITE_POSTPROCESS: "true"
+      SEG_SUITE_MIN_AREA: "25"
+      SEG_SUITE_CLOSE_RADIUS: "2"
+    volumes:
+      - ./docker_runs:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import json,urllib.request; r=urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3); raise SystemExit(0 if json.load(r).get('status')=='ok' else 1)"]
+      interval: 15s
+      timeout: 5s
+      retries: 5

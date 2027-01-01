@@ -1,0 +1,365 @@
+{
+  "backend": "reference-rule",
+  "segmenter_info": {
+    "name": "reference-rule",
+    "num_classes": 5,
+    "class_names": [
+      "background",
+      "crack",
+      "corrosion",
+      "pole",
+      "hazard_zone"
+    ]
+  },
+  "postprocess": true,
+  "min_area": 25,
+  "close_radius": 2,
+  "open_radius": 0,
+  "repeats": 3,
+  "note": "Backend: built-in reference-rule segmenter (classical colour/adaptive-darkness rules calibrated on the synthetic palette, NOT a trained model) + post-processing (min_area=25 px, close_radius=2). Images: 3 real concrete/asphalt cracks with dataset masks (Apache-2.0), 2 rusty-metal photos (Apache-2.0), 1 COCO128 street image.",
+  "images": [
+    {
+      "image": "corrosion-metal-01026.jpg",
+      "width": 512,
+      "height": 512,
+      "latency_ms": 18.874,
+      "latency_runs_ms": [
+        17.847,
+        21.237,
+        18.874
+      ],
+      "pixel_counts": {
+        "crack": 5468,
+        "corrosion": 172,
+        "pole": 49273,
+        "hazard_zone": 0
+      },
+      "pixel_share_pct": {
+        "crack": 2.086,
+        "corrosion": 0.066,
+        "pole": 18.796,
+        "hazard_zone": 0.0
+      },
+      "instances": {
+        "crack": {
+          "components": 37,
+          "pixels": 5468,
+          "largest_component": 1454
+        },
+        "corrosion": {
+          "components": 3,
+          "pixels": 172,
+          "largest_component": 92
+        },
+        "pole": {
+          "components": 18,
+          "pixels": 49273,
+          "largest_component": 40660
+        },
+        "hazard_zone": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        }
+      },
+      "source_dataset": "iamcloud/Corrosion_Dataset (Hugging Face, Roboflow export)",
+      "source_url": "https://huggingface.co/datasets/iamcloud/Corrosion_Dataset/resolve/main/test/01026_JPG.rf.22676e5063e80c157ddb50708bb379d7.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "overlay": "results/infer_real/overlays/corrosion-metal-01026_overlay.jpg"
+    },
+    {
+      "image": "corrosion-metal-0394.jpg",
+      "width": 512,
+      "height": 512,
+      "latency_ms": 21.981,
+      "latency_runs_ms": [
+        24.209,
+        21.797,
+        21.981
+      ],
+      "pixel_counts": {
+        "crack": 18904,
+        "corrosion": 4285,
+        "pole": 27256,
+        "hazard_zone": 0
+      },
+      "pixel_share_pct": {
+        "crack": 7.211,
+        "corrosion": 1.635,
+        "pole": 10.397,
+        "hazard_zone": 0.0
+      },
+      "instances": {
+        "crack": {
+          "components": 55,
+          "pixels": 18904,
+          "largest_component": 14025
+        },
+        "corrosion": {
+          "components": 8,
+          "pixels": 4285,
+          "largest_component": 2193
+        },
+        "pole": {
+          "components": 155,
+          "pixels": 27256,
+          "largest_component": 7782
+        },
+        "hazard_zone": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        }
+      },
+      "source_dataset": "iamcloud/Corrosion_Dataset (Hugging Face, Roboflow export)",
+      "source_url": "https://huggingface.co/datasets/iamcloud/Corrosion_Dataset/resolve/main/test/0394_jpg.rf.f7cd55f1721260c885ffb3c5e0f1bcda.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "overlay": "results/infer_real/overlays/corrosion-metal-0394_overlay.jpg"
+    },
+    {
+      "image": "crack-o-178.jpg",
+      "width": 256,
+      "height": 256,
+      "latency_ms": 5.643,
+      "latency_runs_ms": [
+        5.643,
+        5.592,
+        5.662
+      ],
+      "pixel_counts": {
+        "crack": 3264,
+        "corrosion": 0,
+        "pole": 520,
+        "hazard_zone": 0
+      },
+      "pixel_share_pct": {
+        "crack": 4.98,
+        "corrosion": 0.0,
+        "pole": 0.793,
+        "hazard_zone": 0.0
+      },
+      "instances": {
+        "crack": {
+          "components": 10,
+          "pixels": 3264,
+          "largest_component": 2886
+        },
+        "corrosion": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        },
+        "pole": {
+          "components": 26,
+          "pixels": 520,
+          "largest_component": 179
+        },
+        "hazard_zone": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        }
+      },
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-178.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "overlay": "results/infer_real/overlays/crack-o-178_overlay.jpg",
+      "mask_eval": {
+        "mask_file": "crack-o-178_mask.png",
+        "crack_iou": 0.552089,
+        "crack_dice": 0.711414,
+        "gt_crack_pixels": 5290,
+        "pred_crack_pixels": 3264,
+        "tp": 2920,
+        "fp": 344,
+        "fn": 2025
+      }
+    },
+    {
+      "image": "crack-o-252.jpg",
+      "width": 256,
+      "height": 256,
+      "latency_ms": 4.85,
+      "latency_runs_ms": [
+        4.924,
+        4.85,
+        4.795
+      ],
+      "pixel_counts": {
+        "crack": 547,
+        "corrosion": 0,
+        "pole": 1102,
+        "hazard_zone": 0
+      },
+      "pixel_share_pct": {
+        "crack": 0.835,
+        "corrosion": 0.0,
+        "pole": 1.682,
+        "hazard_zone": 0.0
+      },
+      "instances": {
+        "crack": {
+          "components": 8,
+          "pixels": 547,
+          "largest_component": 207
+        },
+        "corrosion": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        },
+        "pole": {
+          "components": 86,
+          "pixels": 1102,
+          "largest_component": 396
+        },
+        "hazard_zone": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        }
+      },
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-252.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "overlay": "results/infer_real/overlays/crack-o-252_overlay.jpg",
+      "mask_eval": {
+        "mask_file": "crack-o-252_mask.png",
+        "crack_iou": 0.319188,
+        "crack_dice": 0.483916,
+        "gt_crack_pixels": 2598,
+        "pred_crack_pixels": 547,
+        "tp": 519,
+        "fp": 28,
+        "fn": 1079
+      }
+    },
+    {
+      "image": "crack-o-578.jpg",
+      "width": 256,
+      "height": 256,
+      "latency_ms": 4.293,
+      "latency_runs_ms": [
+        4.359,
+        4.262,
+        4.293
+      ],
+      "pixel_counts": {
+        "crack": 1506,
+        "corrosion": 0,
+        "pole": 2472,
+        "hazard_zone": 0
+      },
+      "pixel_share_pct": {
+        "crack": 2.298,
+        "corrosion": 0.0,
+        "pole": 3.772,
+        "hazard_zone": 0.0
+      },
+      "instances": {
+        "crack": {
+          "components": 8,
+          "pixels": 1506,
+          "largest_component": 781
+        },
+        "corrosion": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        },
+        "pole": {
+          "components": 38,
+          "pixels": 2472,
+          "largest_component": 577
+        },
+        "hazard_zone": {
+          "components": 0,
+          "pixels": 0,
+          "largest_component": 0
+        }
+      },
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-578.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "overlay": "results/infer_real/overlays/crack-o-578_overlay.jpg",
+      "mask_eval": {
+        "mask_file": "crack-o-578_mask.png",
+        "crack_iou": 0.435465,
+        "crack_dice": 0.606723,
+        "gt_crack_pixels": 5483,
+        "pred_crack_pixels": 1506,
+        "tp": 1498,
+        "fp": 8,
+        "fn": 1934
+      }
+    },
+    {
+      "image": "street_000000000257.jpg",
+      "width": 512,
+      "height": 384,
+      "latency_ms": 74.83,
+      "latency_runs_ms": [
+        74.83,
+        77.152,
+        74.608
+      ],
+      "pixel_counts": {
+        "crack": 20086,
+        "corrosion": 759,
+        "pole": 32124,
+        "hazard_zone": 49
+      },
+      "pixel_share_pct": {
+        "crack": 10.216,
+        "corrosion": 0.386,
+        "pole": 16.339,
+        "hazard_zone": 0.025
+      },
+      "instances": {
+        "crack": {
+          "components": 131,
+          "pixels": 20086,
+          "largest_component": 3123
+        },
+        "corrosion": {
+          "components": 18,
+          "pixels": 759,
+          "largest_component": 245
+        },
+        "pole": {
+          "components": 331,
+          "pixels": 32124,
+          "largest_component": 21787
+        },
+        "hazard_zone": {
+          "components": 1,
+          "pixels": 49,
+          "largest_component": 49
+        }
+      },
+      "source_dataset": "COCO128 \u2014 MS COCO train2017 subset packaged by Ultralytics",
+      "source_url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "license": "MS COCO image license (Flickr CC per cocodataset.org/#termsofuse); COCO128 packaging GPL-3.0",
+      "overlay": "results/infer_real/overlays/street_000000000257_overlay.jpg"
+    }
+  ],
+  "summary": {
+    "num_images": 6,
+    "latency": {
+      "mean_ms": 21.745,
+      "p50_ms": 12.258,
+      "p95_ms": 61.618
+    },
+    "mean_pixel_share_pct": {
+      "crack": 4.604,
+      "corrosion": 0.348,
+      "pole": 8.63,
+      "hazard_zone": 0.004
+    },
+    "mask_eval": {
+      "num_images_with_gt": 3,
+      "mean_crack_iou": 0.435581,
+      "mean_crack_dice": 0.600684
+    }
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "raw": {
+    "num_images": 6,
+    "num_classes": 5,
+    "miou": 0.947205,
+    "miou_fg": 0.936005,
+    "per_image_miou_mean": 0.950597,
+    "pixel_accuracy": 0.99233,
+    "mean_boundary_f1": 0.837478,
+    "boundary_tolerance_px": 2,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "background",
+        "iou": 0.992002,
+        "dice": 0.995985,
+        "gt_pixels": 333925,
+        "pred_pixels": 336519,
+        "boundary_precision": null,
+        "boundary_recall": null,
+        "boundary_f1": null
+      },
+      {
+        "class_id": 1,
+        "class_name": "crack",
+        "iou": 0.862009,
+        "dice": 0.925892,
+        "gt_pixels": 2300,
+        "pred_pixels": 2018,
+        "boundary_precision": 0.992655,
+        "boundary_recall": 0.935921,
+        "boundary_f1": 0.963454
+      },
+      {
+        "class_id": 2,
+        "class_name": "corrosion",
+        "iou": 0.959111,
+        "dice": 0.979129,
+        "gt_pixels": 6528,
+        "pred_pixels": 6600,
+        "boundary_precision": 0.692521,
+        "boundary_recall": 1.0,
+        "boundary_f1": 0.818331
+      },
+      {
+        "class_id": 3,
+        "class_name": "pole",
+        "iou": 0.928831,
+        "dice": 0.963102,
+        "gt_pixels": 37307,
+        "pred_pixels": 35001,
+        "boundary_precision": 0.398519,
+        "boundary_recall": 1.0,
+        "boundary_f1": 0.569916
+      },
+      {
+        "class_id": 4,
+        "class_name": "hazard_zone",
+        "iou": 0.994071,
+        "dice": 0.997027,
+        "gt_pixels": 13156,
+        "pred_pixels": 13078,
+        "boundary_precision": 0.998211,
+        "boundary_recall": 0.998211,
+        "boundary_f1": 0.998211
+      }
+    ],
+    "confusion_matrix": [
+      [
+        333876,
+        4,
+        45,
+        0,
+        0
+      ],
+      [
+        130,
+        1999,
+        0,
+        171,
+        0
+      ],
+      [
+        100,
+        0,
+        6427,
+        1,
+        0
+      ],
+      [
+        2364,
+        0,
+        123,
+        34820,
+        0
+      ],
+      [
+        49,
+        15,
+        5,
+        9,
+        13078
+      ]
+    ],
+    "class_names": [
+      "background",
+      "crack",
+      "corrosion",
+      "pole",
+      "hazard_zone"
+    ]
+  },
+  "postprocessed": {
+    "num_images": 6,
+    "num_classes": 5,
+    "miou": 0.952541,
+    "miou_fg": 0.941584,
+    "per_image_miou_mean": 0.953396,
+    "pixel_accuracy": 0.996796,
+    "mean_boundary_f1": 0.95629,
+    "boundary_tolerance_px": 2,
+    "per_class": [
+      {
+        "class_id": 0,
+        "class_name": "background",
+        "iou": 0.996371,
+        "dice": 0.998182,
+        "gt_pixels": 333925,
+        "pred_pixels": 334516,
+        "boundary_precision": null,
+        "boundary_recall": null,
+        "boundary_f1": null
+      },
+      {
+        "class_id": 1,
+        "class_name": "crack",
+        "iou": 0.816536,
+        "dice": 0.899004,
+        "gt_pixels": 2300,
+        "pred_pixels": 2116,
+        "boundary_precision": 1.0,
+        "boundary_recall": 0.924228,
+        "boundary_f1": 0.960622
+      },
+      {
+        "class_id": 2,
+        "class_name": "corrosion",
+        "iou": 0.971522,
+        "dice": 0.985555,
+        "gt_pixels": 6528,
+        "pred_pixels": 6695,
+        "boundary_precision": 0.992366,
+        "boundary_recall": 0.938793,
+        "boundary_f1": 0.964837
+      },
+      {
+        "class_id": 3,
+        "class_name": "pole",
+        "iou": 0.984205,
+        "dice": 0.99204,
+        "gt_pixels": 37307,
+        "pred_pixels": 36811,
+        "boundary_precision": 0.820645,
+        "boundary_recall": 1.0,
+        "boundary_f1": 0.901488
+      },
+      {
+        "class_id": 4,
+        "class_name": "hazard_zone",
+        "iou": 0.994071,
+        "dice": 0.997027,
+        "gt_pixels": 13156,
+        "pred_pixels": 13078,
+        "boundary_precision": 0.998211,
+        "boundary_recall": 0.998211,
+        "boundary_f1": 0.998211
+      }
+    ],
+    "confusion_matrix": [
+      [
+        333613,
+        131,
+        179,
+        2,
+        0
+      ],
+      [
+        270,
+        1985,
+        0,
+        45,
+        0
+      ],
+      [
+        12,
+        0,
+        6516,
+        0,
+        0
+      ],
+      [
+        543,
+        0,
+        0,
+        36764,
+        0
+      ],
+      [
+        78,
+        0,
+        0,
+        0,
+        13078
+      ]
+    ],
+    "class_names": [
+      "background",
+      "crack",
+      "corrosion",
+      "pole",
+      "hazard_zone"
+    ]
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "datasets": [
+    {
+      "name": "Crack Segmentation Dataset",
+      "home": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "Corrosion Dataset",
+      "home": "https://huggingface.co/datasets/iamcloud/Corrosion_Dataset",
+      "license": "Apache-2.0"
+    },
+    {
+      "name": "COCO128 (MS COCO train2017 subset)",
+      "home": "https://cocodataset.org/",
+      "license": "MS COCO terms / packaging GPL-3.0"
+    }
+  ],
+  "bundled_note": "Sample copies downscaled to max side 512 px and re-encoded as JPEG q=86 for a small repo footprint.",
+  "samples": [
+    {
+      "file": "crack-o-578.jpg",
+      "width": 256,
+      "height": 256,
+      "bytes": 7858,
+      "sha256": "848307667e2b02d86e476240eceaf8565a2c2f3cfc08d8def0968c42eb80a7e1",
+      "mask_file": "masks/crack-o-578_mask.png",
+      "mask_sha256": "45ecbaa3de10da91b1f6c1db15326117a529444eed510342331ad029bf79ba8d",
+      "mask_positive_pixels": 5483,
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-578.jpg",
+      "mask_source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/masks/crack-o-578.png",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "note": "Real concrete/asphalt crack photo (256x256 crop); mask is the dataset's crack annotation, binarised to 0/255."
+    },
+    {
+      "file": "crack-o-252.jpg",
+      "width": 256,
+      "height": 256,
+      "bytes": 8332,
+      "sha256": "bbd1188a9e6c49add7f5743e9f1928ed15ef57af8650d119afe06fa72c6ac5ef",
+      "mask_file": "masks/crack-o-252_mask.png",
+      "mask_sha256": "f053005ccfcad648837ff4c64cbcfae47fae07f3ead9f1f96d0a109a1714759e",
+      "mask_positive_pixels": 2598,
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-252.jpg",
+      "mask_source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/masks/crack-o-252.png",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "note": "Real concrete/asphalt crack photo (256x256 crop); mask is the dataset's crack annotation, binarised to 0/255."
+    },
+    {
+      "file": "crack-o-178.jpg",
+      "width": 256,
+      "height": 256,
+      "bytes": 13498,
+      "sha256": "0b8f940adb11b83c9cea7cb013c775866e5e304790675824b79b14f46941def1",
+      "mask_file": "masks/crack-o-178_mask.png",
+      "mask_sha256": "d81d12677d3de3cee7326f1462ff1f2279f63f39efe4b6382bfa4370f3f818ef",
+      "mask_positive_pixels": 5290,
+      "source_dataset": "SandeepChaurasiya/crack_segmentation_dataset (Hugging Face)",
+      "source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/images/crack-o-178.jpg",
+      "mask_source_url": "https://huggingface.co/datasets/SandeepChaurasiya/crack_segmentation_dataset/resolve/main/crack_segmentation_dataset/masks/crack-o-178.png",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "note": "Real concrete/asphalt crack photo (256x256 crop); mask is the dataset's crack annotation, binarised to 0/255."
+    },
+    {
+      "file": "corrosion-metal-0394.jpg",
+      "width": 512,
+      "height": 512,
+      "bytes": 48560,
+      "sha256": "0a05fbf0330620c436166d56fbb1d38faeda7b33a71ff88c2d382d044e527074",
+      "source_dataset": "iamcloud/Corrosion_Dataset (Hugging Face, Roboflow export)",
+      "source_url": "https://huggingface.co/datasets/iamcloud/Corrosion_Dataset/resolve/main/test/0394_jpg.rf.f7cd55f1721260c885ffb3c5e0f1bcda.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "note": "Real photo of rusted metal; source split test/, original 640x640, downscaled to max side 512."
+    },
+    {
+      "file": "corrosion-metal-01026.jpg",
+      "width": 512,
+      "height": 512,
+      "bytes": 30626,
+      "sha256": "2fb41c68167290b6d7b2efc6d92fe613f5cfb95d28ec45b29697fb8a90c1f46f",
+      "source_dataset": "iamcloud/Corrosion_Dataset (Hugging Face, Roboflow export)",
+      "source_url": "https://huggingface.co/datasets/iamcloud/Corrosion_Dataset/resolve/main/test/01026_JPG.rf.22676e5063e80c157ddb50708bb379d7.jpg",
+      "license": "Apache-2.0 (declared on dataset card)",
+      "license_url": "https://www.apache.org/licenses/LICENSE-2.0",
+      "note": "Real photo of rusted metal; source split test/, original 640x640, downscaled to max side 512."
+    },
+    {
+      "file": "street_000000000257.jpg",
+      "width": 512,
+      "height": 384,
+      "bytes": 54902,
+      "sha256": "273c93fd3f0320aa35d786e4b3bd26e3f610525ed76d60b01557a8d0a0fe3fbb",
+      "source_dataset": "COCO128 \u2014 MS COCO train2017 subset packaged by Ultralytics",
+      "source_url": "https://github.com/ultralytics/assets/releases/download/v0.0.0/coco128.zip",
+      "page_url": "https://cocodataset.org/#explore?id=257",
+      "license": "MS COCO image license (Flickr CC per cocodataset.org/#termsofuse); COCO128 packaging GPL-3.0",
+      "license_url": "https://cocodataset.org/#termsofuse",
+      "note": "Street scene with flagpoles / arch (image id 000000000257); downscaled to max side 512."
+    }
+  ]
+}
